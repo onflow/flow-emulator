@@ -11,11 +11,11 @@ require (
 	github.com/grpc-ecosystem/go-grpc-prometheus v1.2.0
 	github.com/improbable-eng/grpc-web v0.15.0
 	github.com/logrusorgru/aurora v2.0.3+incompatible
-	github.com/onflow/cadence v1.10.6
+	github.com/onflow/cadence v1.10.9
 	github.com/onflow/crypto v0.27.2
 	github.com/onflow/flow-core-contracts/lib/go/templates v1.10.4
-	github.com/onflow/flow-go v0.51.1-0.20260818190615-51d198a4e379
-	github.com/onflow/flow-go-sdk v1.10.9
+	github.com/onflow/flow-go v0.52.0
+	github.com/onflow/flow-go-sdk v1.10.11
 	github.com/onflow/flow-nft/lib/go/contracts v1.4.1
 	github.com/onflow/flow/protobuf/go/flow v0.4.20
 	github.com/prometheus/client_golang v1.23.2
